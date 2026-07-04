@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mags Café icon">
+  <rect width="64" height="64" rx="12" fill="#0a0a0a"/>
+  <path d="M20 18h24c6 0 10 4 10 10v8c0 6-4 10-10 10H20c-6 0-10-4-10-10v-8c0-6 4-10 10-10z" fill="#d4af37"/>
+  <path d="M24 24h16c3 0 6 2 6 6v4c0 4-3 6-6 6H24c-3 0-6-2-6-6v-4c0-4 3-6 6-6z" fill="#fff"/>
+  <path d="M27 32h10" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round"/>
+</svg>
